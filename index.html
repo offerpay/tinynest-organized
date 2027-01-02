@@ -27,6 +27,7 @@ main{max-width:640px;margin:0 auto;padding:16px}
 h1.pname{font-size:1.35rem;line-height:1.35;margin:18px 0}
 .btn{display:block;text-align:center;background:#f7ca00;color:#111;font-size:1.2rem;font-weight:700;padding:18px;border-radius:14px;text-decoration:none}
 .btn:active{background:#e8bc00}
+.trust{text-align:center;color:#888;font-size:.85rem;margin-top:10px}
 footer{padding:28px 16px 36px;text-align:center;color:#999;font-size:.8rem}
 </style>
 </head>
@@ -55,6 +56,7 @@ function product(slug){
     +media(p,"pimg")
     +'<h1 class="pname">'+esc(p[1])+'</h1>'
     +'<a class="btn" href="https://www.amazon.com/dp/'+p[2]+'?tag=tinynestorgan-20" target="_blank" rel="noopener sponsored">View on Amazon</a>'
+    +'<p class="trust">Secure checkout on Amazon · Fast delivery · Easy returns</p>'
     +'</main>';
 }
 function render(){
